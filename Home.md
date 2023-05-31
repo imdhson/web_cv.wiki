@@ -1,5 +1,5 @@
 # web_cv
-[한국어 README.md](README-ko.md)
+[한국어 wiki](README-ko.md)
 <br>
 A simple way to using OpenCV function on the web.<br>
 using python-OpenCV, Golang WebServer.<br>
